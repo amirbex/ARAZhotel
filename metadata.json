@@ -1,0 +1,8 @@
+{
+  "name": "طرح سیستم‌سازی هتل آراز",
+  "description": "طرح جامع سیستم‌سازی، مهندسی منو و کنترل کیفی بخش F&B (هتل آراز)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
